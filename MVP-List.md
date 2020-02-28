@@ -1,3 +1,5 @@
+Users 
+
 |       Column Name | Data Type | Details    |
 |------------------:|-----------|------------|
 | id                | integer   | null false |
