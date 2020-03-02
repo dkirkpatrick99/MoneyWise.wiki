@@ -7,7 +7,6 @@ Users
 | email             | string    | null false |
 | company_name      | string    |            |
 | description       | text      |            |
-| profile_image_url | string    |            |
 | session_token     | string    | null false |
 | password_digest   | string    | null false |
 | created_at        | datetime  | null false |
@@ -26,7 +25,6 @@ Campaign
 | duration          | integer   | null false |
 | owner_id          | integer   | null false |
 | goal_bool         | boolean   | null false |
-| video_image_url   | text      |            |
 | created_at        | datetime  | null false |
 | updated_at        | datetime  |            |
 
