@@ -28,3 +28,13 @@
 
 * GET /api/campaigns/:campaign_id/rewards
 * GET /api/campaigns/:campaign_id/rewards/:id
+
+Frontend Routes
+
+* / - homepage when not logged in
+* / - modal popup
+* / - modal popup
+* /home - homepage when logged in
+* /campaigns - campaign index
+* /campaigns/:campaignId - campaign show
+* /users/:userId/profile - user profile show
